@@ -214,6 +214,13 @@ bp1kk1pb/pp4pp/nn1kk1nn/8/8/pp1kk1pp/pp4pp/nn1kk1nn w - - 0 1`;
               ctx.fillRect(size*x/8, size*y/8, size/8, size/8);
             }
           }
+          ctx.fillStyle = "black";
+          ctx.font = "25px sans-serif";
+          for (let y = 0; y < 8; y++) {
+            for (let x = 0; x < 8; x++) {
+              ctx.fillText(board[y][x].toUpperCase(),f(x) - 12.5,f(y) + 12.5);
+            }
+          }
           ctx.strokeStyle = "orange";
           ctx.strokeWidth = 10;
           for (let y = 0; y < 8; y++) {
@@ -227,13 +234,6 @@ bp1kk1pb/pp4pp/nn1kk1nn/8/8/pp1kk1pp/pp4pp/nn1kk1nn w - - 0 1`;
               ctx.moveTo(f(tar[1]),f(tar[0]));
               ctx.lineTo(f(tar[1] - (dx + dy/2)/10), f(tar[0] - (dy - dx/2)/10));
               ctx.stroke();
-            }
-          }
-          ctx.fillStyle = "black";
-          ctx.font = "15px sans-serif";
-          for (let y = 0; y < 8; y++) {
-            for (let x = 0; x < 8; x++) {
-              ctx.fillText(board[y][x].toUpperCase(),f(x) - 7.5,f(y) + 7.5);
             }
           }
         }
