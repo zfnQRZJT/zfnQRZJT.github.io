@@ -192,7 +192,7 @@ bp1kk1pb/pp4pp/nn1kk1nn/8/8/pp1kk1pp/pp4pp/nn1kk1nn w - - 0 1`;
         document.body.innerHTML = "";
         for (let b = 0; b < 125; b++) {
           let board = FENS[b];
-          document.body.append("<canvas id='cv" + b + "' width='" + size + "' height='" + size + "'></canvas>");
+          document.body.insertAdjacentHTML("beforeend","<canvas id='cv" + b + "' width='" + size + "' height='" + size + "'></canvas>");
           let ctx = document.getElementById("cv" + b);
           ctx.fillStyle = "white";
           for (let y = 0; y < 8; y++) {
